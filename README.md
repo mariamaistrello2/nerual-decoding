@@ -44,7 +44,7 @@ from 128-channel EEG recordings.
 - Investigation of generalization and potential biases
   in EEG decoding.
 
-[View notebook](notebooks/03_motor_imagery_decoding.ipynb)
+[View notebook](motor_imagery_decoding.ipynb)
 
 ### Part 4 — Auditory Attention Decoding
 
@@ -64,7 +64,7 @@ classification methods.
 - Analysis of decoding accuracy, channel redundancy,
   and computational efficiency.
 
-[View notebook](notebooks/04_auditory_attention_decoding.ipynb)
+[View notebook](auditory_attention_decoding.ipynb)
 
 ## Technologies
 
